@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Votre Nom</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <nav>
+        <span class="logo">Rodin Witman</span>
+        <ul class="nav-links">
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero">
+        <span class="tag">Disponible pour de nouveaux projets</span>
+        <h1>Développeur &amp;<br>Designer Web</h1>
+        <p>Je crée des sites et applications web propres et fonctionnels. Basé à Paris, disponible en freelance.</p>
+        <div class="hero-btns">
+            <a href="#projects" class="btn btn-dark">Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+        </div>
+    </section>
+
+    <section id="about" class="fade">
+        <h2>À propos</h2>
+        <p>
+            Développeur web avec 4 ans d'expérience, je me spécialise dans la création d'interfaces simples et efficaces. J'aime le code propre et les designs qui vont à l'essentiel.
+        </p>
+        <div class="about-stats">
+            <div class="stat">
+                <strong>4+</strong>
+                <span>Années d'expérience</span>
+            </div>
+            <div class="stat">
+                <strong>30+</strong>
+                <span>Projets réalisés</span>
+            </div>
+            <div class="stat">
+                <strong>15+</strong>
+                <span>Clients satisfaits</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="fade">
+        <h2>Compétences</h2>
+        <div class="skills-list">
+            <span class="skill-tag">HTML / CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Responsive Design</span>
+        </div>
+    </section>
+
+    <section id="projects" class="fade">
+        <h2>Projets</h2>
+        <div class="projects-list">
+
+            <div class="project">
+                <div class="project-header">
+                    <h3>Nom du Projet #1</h3>
+                    <a href="#" class="project-link">Voir →</a>
+                </div>
+                <p>Description du projet : ce qu'il fait, le problème qu'il résout, et ce que vous avez appris en le créant.</p>
+                <div class="project-tags">
+                    <span>React</span><span>Node.js</span><span>MongoDB</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-header">
+                    <h3>Nom du Projet #2</h3>
+                    <a href="#" class="project-link">Voir →</a>
+                </div>
+                <p>Description du projet : contexte, technologies utilisées, et résultats obtenus pour le client ou les utilisateurs.</p>
+                <div class="project-tags">
+                    <span>Vue.js</span><span>Python</span><span>API REST</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-header">
+                    <h3>Nom du Projet #3</h3>
+                    <a href="#" class="project-link">Voir →</a>
+                </div>
+                <p>Description du projet : expliquez ce qui était challengeant et comment vous l'avez résolu.</p>
+                <div class="project-tags">
+                    <span>HTML/CSS</span><span>JavaScript</span><span>Figma</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="fade">
+        <h2>Travaillons ensemble</h2>
+        <p>Un projet, une idée, une question ? N'hésitez pas à me contacter.</p>
+        <a href="mailto:rodinwitman9@gmail.com" class="email">rodinwitman9@gmail.com</a>
+        <div class="social-row">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Twitter</a>
+            <a href="#">Dribbble</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Votre Nom — Fait avec soin.
+    </footer>
+
+    <script>
+        const els = document.querySelectorAll('.fade');
+        const obs = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) e.target.classList.add('in');
+            });
+        }, {
+            threshold: 0.1
+        });
+        els.forEach(el => obs.observe(el));
+    </script>
+
+</body>
+
+</html>
